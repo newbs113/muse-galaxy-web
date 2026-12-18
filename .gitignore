@@ -1,0 +1,10 @@
+
+# Omega snapshot exclusions
+.env
+*.keystore
+*-token*.txt
+*-token-hash.txt
+app.db*
+node_modules/
+.venv/
+__pycache__/
